@@ -1,86 +1,96 @@
-<h1 align="center">Hey 👋, I'm Riyad</h1>
-<h3 align="center">Software Engineer | Product Builder</h3>
+<h1 align="center">Hi, I'm Riyad Arafat 👋</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=riyad-arafat&label=Profile%20views&color=0e75b6&style=flat-square" alt="riyad" />
+  <strong>Software Engineer · Full-Stack & Product Engineering</strong>
+</p>
+
+<p align="center">
+  I build reliable web, mobile, and SaaS products from idea to production.
+</p>
+
+<p align="center">
+  <a href="mailto:riyad.arafat@outlook.com">Email</a>
+  ·
+  <a href="https://linkedin.com/in/riyadarafat">LinkedIn</a>
+  ·
+  <a href="https://riyadstud.notion.site/Riyad-Arafat-3a02c56822ef81c8875af49aa3e6e82a">Resume</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=riyad-arafat&label=Profile%20views&color=2563eb&style=flat-square" alt="Riyad Arafat profile views" />
 </p>
 
 ---
 
-### 🚀 About Me
+## About me
 
-- 💻 Software Engineer with **5+ years of experience**
-- 🧠 I build **software products end-to-end** (frontend, backend, systems)
-- 📈 Building a **stealth product used in real-world scenarios**
-- ⚡ Focused on **scalable systems, performance, and clean architecture**
-- 🎯 I optimize for **shipping and real impact**, not just code
-- ⚙️ Handling **real-world data, performance, and system complexity**
+I'm a software engineer from Egypt with **5+ years of experience** working with distributed international teams.
 
----
+- I build products end-to-end across frontend, backend, databases, and deployment.
+- I enjoy turning complex business requirements into simple, maintainable software.
+- I'm currently building a **stealth SaaS product** for real-world business operations.
+- I care about product ownership, clean architecture, performance, and shipping useful software.
+- I'm open to remote software engineering opportunities.
 
-### 🛠 Tech Stack
+## Tech stack
 
-**Core**
-- JavaScript / TypeScript
-- Python
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>TypeScript, JavaScript, Python</td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>React, Next.js, React Native, Flutter, Ant Design</td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>Node.js, NestJS, Express, REST APIs</td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td>PostgreSQL, MySQL, SQLite, Prisma ORM</td>
+  </tr>
+  <tr>
+    <td><strong>Cloud & Delivery</strong></td>
+    <td>Azure, Docker, CI/CD, Git</td>
+  </tr>
+  <tr>
+    <td><strong>Testing</strong></td>
+    <td>Jest, Cypress</td>
+  </tr>
+</table>
 
-**Frontend**
-- React, Next.js, React Native, Flutter
+## What I work on
 
-**Backend**
-- Node.js, Express, NestJS
-- REST APIs
+- Full-stack SaaS platforms
+- Business systems and internal tools
+- Web and mobile applications
+- Multi-tenant architecture and role-based access
+- API design, database modeling, and deployment workflows
 
-**Database**
-- PostgreSQL, MySQL
+## Open source
 
-**Tools**
-- Git, Postman, Cypress
+### [Formik Stepper](https://github.com/Riyad-Arafat/formik-stepper)
 
----
+A reusable React component for building validated multi-step forms with Formik.
 
-### 🔥 Current Focus
+## Engineering principles
 
-- Building a **production-ready system from scratch**
-- Designing **scalable architecture**
-- Solving **real business problems**
+> Build for real users. Keep the architecture clear. Ship, learn, and improve.
 
----
+- Clarity over cleverness
+- Maintainability over shortcuts
+- Product impact over unnecessary complexity
 
-### 📌 Mindset
-
-- Build fast. Iterate faster.  
-- Systems > features  
-- Impact > complexity  
-
----
-
-### 🌍 Connect With Me
+## GitHub activity
 
 <p align="center">
-<a href="https://linkedin.com/in/riyadarafat" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-<a href="https://twitter.com/riyadelberkawy" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30" width="40" />
-</a>
-<a href="https://fb.com/riyadelberkawy" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" />
-</a>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=riyad-arafat&theme=transparent&hide_border=true" alt="Riyad Arafat GitHub streak" />
 </p>
 
 ---
 
-### 📫 Contact
-
-- 📧 riyad.arafat@outlook.com  
-- 📄 Resume: https://riyadstud.notion.site/Riyad-76b285787d6447b88d5b4ff0aa1be647
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=riyad-arafat&theme=tokyonight" />
+  <a href="mailto:riyad.arafat@outlook.com"><strong>Let's build something useful.</strong></a>
 </p>
-
