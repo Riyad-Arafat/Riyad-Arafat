@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:riyad.arafat@outlook.com">Email</a>
+  <a href="mailto:riyad.moneim.arafat@gmail.com">Email</a>
   ·
   <a href="https://linkedin.com/in/riyadarafat">LinkedIn</a>
   ·
@@ -92,5 +92,5 @@ A reusable React component for building validated multi-step forms with Formik.
 ---
 
 <p align="center">
-  <a href="mailto:riyad.arafat@outlook.com"><strong>Let's build something useful.</strong></a>
+  <a href="mailto:riyad.moneim.arafat@gmail.com"><strong>Let's build something useful.</strong></a>
 </p>
